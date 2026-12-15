@@ -1,0 +1,122 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<title>Modemo — سياسة الخصوصية</title>
+<style>
+  :root { --bg:#111214; --text:#f2f3f5; --muted:#adb4c1; --accent:#a9c4ff; --line:#33353a; }
+  body { margin:0; background:var(--bg); color:var(--text); font:16px/1.8 -apple-system, "Segoe UI", Tahoma, sans-serif; }
+  main { max-width:760px; margin:0 auto; padding:32px 16px 64px; }
+  h1 { font-size:26px; margin:0 0 4px; } h2 { font-size:19px; margin:32px 0 8px; color:var(--accent); }
+  p, li { color:var(--text); } .muted { color:var(--muted); font-size:14px; }
+  hr { border:0; border-top:1px solid var(--line); margin:48px 0; }
+  [lang=en] { direction:ltr; text-align:left; }
+  a { color:var(--accent); }
+@media(prefers-color-scheme:light){:root{--bg:#f3f4f6;--text:#17191c;--accent:#254dae;--muted:#535860;--line:#d6d8dc}}
+body{overflow-wrap:anywhere}nav{display:flex;align-items:center;gap:16px;flex-wrap:wrap;padding-bottom:18px;border-bottom:1px solid var(--line);margin-bottom:24px}nav img{border-radius:14px}nav strong{font-size:22px;margin-inline-end:auto}section{scroll-margin:24px}li{margin-block:9px}ul{padding-inline-start:22px}h2{line-height:1.45}a{text-underline-offset:4px}
+</style>
+</head>
+<body>
+<main>
+<nav><img src="support/icon.png" alt="" width="52" height="52"><strong>Modemo</strong><a href="#en">English</a><a href="support/">الدعم</a></nav>
+<section lang="ar" id="ar">
+<h1>سياسة الخصوصية — Modemo</h1>
+<p class="muted">آخر تحديث: 15 ديسمبر 2026</p>
+
+<h2>باختصار</h2>
+<p>لا يتطلب Modemo حسابًا، ولا نستخدم أدوات تحليلات أو إعلانات. يخزّن التطبيق سجلك محليًا. تتصل بعض الميزات بخدمات خارجية ترى عنوان IP عند الاتصال، كما هو موضّح أدناه.</p>
+
+<h2>ما يُحفظ على جهازك فقط</h2>
+<ul>
+  <li>آخر اسم شبكة وكلمة مرور تدخلها لمشاركة الواي فاي، في التخزين الآمن. رمز QR يتضمن بيانات الاتصال، فلا تشاركه إلا مع من تثق به.</li>
+  <li>بيانات الدخول للمودم (العنوان، اسم المستخدم، كلمة المرور) — مشفّرة في Keychain على iOS وEncrypted Shared Preferences على Android.</li>
+  <li>قد تظهر آخر نتيجة ونسبتها من الباقة في أدوات الشاشة واختصارات النظام. تُحفظ إعدادات المظهر والفحص التلقائي محليًا.</li>
+  <li>نتائج قياس السرعة وسجل الانقطاعات وظروف كل قياس (واي فاي/بيانات، الوقت).</li>
+  <li>بيانات باقتك (المزود والسرعة المعلنة) التي تدخلها بنفسك.</li>
+  <li>أسماء الأجهزة المتصلة بالمودم وعناوينها (MAC) عند عرضها أو حظرها.</li>
+  <li>مسودة التواصل مع المزوّد لا تُحفظ بعد إغلاق المعاينة. لا يُطلب رقم شكوى. يمكنك إزالة أي بيانات قديمة عبر «حذف كل بياناتي».</li>
+  <li>رقم طلب الإنترنت أو الألياف الذي تدخله بنفسك، والمزود، وتاريخ الطلب وموعد التركيب الموعود.</li>
+</ul>
+
+<h2>اتصالات يجريها التطبيق</h2>
+<ul>
+  <li>عند فتح شاشة الانقطاعات، يفحص التطبيق الاتصال عبر 1.1.1.1 من Cloudflare. وعند فتح رابط الدعم تنتقل إلى X وتطبق سياسة المنصة.</li>
+  <li><b>المودم في شبكتك المحلية:</b> يتصل التطبيق بالمودم مباشرة لعرض الأجهزة وتنفيذ ما تطلبه. لا تمر هذه البيانات بأي خادم خارجي.</li>
+  <li><b>قياس السرعة:</b> يحمّل ويرفع بيانات اختبارية من خوادم Cloudflare (speed.cloudflare.com). مثل أي اتصال بالإنترنت، يرى الخادم عنوان IP الخاص بك. لا نرسل معه أي معلومات عنك. يعمل عند طلبك، وعند فتح التطبيق إذا فعّلت الفحص التلقائي (مغلق افتراضياً).</li>
+  <li><b>فحص بنق الألعاب:</b> اتصال قصير بخوادم سحابية عامة (Amazon Web Services) لقياس زمن الاستجابة فقط.</li>
+  <li><b>صفحة المودم:</b> تبدأ داخل التطبيق من عنوان المودم المحلي الذي تربطه، وما بعدها يحدده المودم نفسه.</li>
+  <li><b>رابط المعلومات:</b> يفتح موقع الهيئة (cst.gov.sa) في متصفح النظام عند اختيارك، دون إرفاق نص الرسالة أو التقرير. لا يتابع التطبيق الشكاوى.</li>
+  <li><b>صفحات المزودين:</b> روابط "طلب إنترنت أو ألياف" تفتح صفحات المزودين الرسمية في متصفح النظام داخل التطبيق. لا يرفق التطبيق بيانات طلبك بالرابط.</li>
+  <li><b>المشاركة:</b> عند ضغطك "شارك" يُمرَّر نص الرسالة الذي راجعته إلى قائمة المشاركة في جهازك، وأنت تختار أين ترسله.</li>
+</ul>
+
+<h2>الأذونات</h2>
+<ul>
+  <li><b>الشبكة المحلية:</b> للتواصل مع المودم.</li>
+  <li><b>الصور (إضافة):</b> لحفظ رمز QR للواي فاي عند طلبك.</li>
+</ul>
+
+<h2>الروابط والدعم</h2><p>تستضيف GitHub Pages هذا الموقع. عند فتح رابط خارجي يتلقى المضيف معلومات اتصال مثل عنوان IP. إذا تواصلت عبر X نستخدم ما ترسله للرد عليك. لا ترسل كلمة مرور أو رمز شبكة أو تقريرًا يتضمن معلومات شخصية.</p>
+<h2>المشاركة</h2>
+<p>لا نبيع بياناتك. التقارير وبطاقات النتائج لا تخرج من جوالك إلا إذا شاركتها أنت.</p>
+
+<h2>حذف بياناتك</h2>
+<p>استخدم «حذف كل بياناتي» في شاشة «عن التطبيق» لمسح كل ما يحفظه التطبيق على جهازك، ثم احذف التطبيق إن أردت. لا تكتفِ بحذف التطبيق: على iOS قد تبقى البيانات المحفوظة في Keychain بعد الحذف وتعود عند إعادة التثبيت. لا يشمل الحذف ما حفظته في الصور أو الملفات أو شاركته خارج التطبيق. أما «فصل المودم» فيحذف بيانات الدخول للمودم فقط.</p>
+
+<h2>الأطفال</h2>
+<p>التطبيق موجّه للبالغين المسؤولين عن شبكة المنزل، ولا يجمع بيانات من أي مستخدم.</p>
+
+<h2>إخلاء مسؤولية</h2>
+<p>Modemo تطبيق مستقل وغير تابع لهيئة الاتصالات والفضاء والتقنية أو لأي جهة حكومية أو مزود خدمة. للمعلومات راجع موقع الهيئة cst.gov.sa. جميع العلامات التجارية مملوكة لأصحابها. القياسات شخصية من جهازك وليست قياساً معتمداً. استخدم التطبيق فقط مع أجهزة تملكها أو مخوّل بإدارتها.</p>
+
+<h2>التواصل</h2>
+<p><a href="https://x.com/AbdullahDevs95" dir="ltr">@AbdullahDevs95 · X</a></p>
+</section>
+
+<hr>
+
+<section lang="en" id="en"><a href="#ar">العربية</a> · <a href="support/">Support</a>
+<h1>Privacy Policy — Modemo</h1>
+<p class="muted">Last updated: December 15, 2026</p>
+<h2>Summary</h2>
+<p>No account, analytics or advertising SDKs are required or used. Modemo stores your history locally. Some features connect to external services that receive your IP address as described below.</p>
+<h2>Stored on your device only</h2>
+<ul><li>Secure storage retains the last Wi-Fi name and password entered for QR sharing. Only share the code with people you trust.</li>
+  <li>Modem login details (address, username, password), encrypted in the iOS Keychain / Android Encrypted Shared Preferences.</li>
+  <li>The last reading and plan comparison may appear in widgets and system shortcuts. Appearance and automatic test settings are stored locally.</li>
+  <li>Speed-test results, outage log and test conditions (Wi-Fi/mobile, time).</li>
+  <li>Your plan details (provider, advertised speed) that you enter.</li>
+  <li>Names and MAC addresses of devices connected to your modem when shown or blocked.</li>
+  <li>Provider message drafts are not saved after preview. No complaint number is requested. Use Delete all my data to remove legacy records.</li>
+  <li>The internet / fiber request number you enter, the provider, the request date and the promised installation date.</li>
+</ul>
+<h2>Network connections</h2>
+<ul><li>While the outage screen is open, Modemo checks connectivity via Cloudflare at 1.1.1.1. Opening the support link takes you to X, where its privacy policy applies.</li>
+  <li><b>Your modem (local network):</b> the app talks to your modem directly; this data does not pass through any external server.</li>
+  <li><b>Speed test:</b> downloads and uploads test data from Cloudflare (speed.cloudflare.com). Like any internet connection, that server sees your IP address. We send nothing about you with it. It runs when you ask, and when you open the app if you turn on automatic checks (off by default).</li>
+  <li><b>Game ping test:</b> short connections to public cloud servers (Amazon Web Services), used only to measure response time. Like any connection, those servers see your IP address; nothing else is sent.</li>
+  <li><b>Modem page:</b> opens inside the app starting at the local modem address you link; where it goes from there is up to the modem's own page.</li>
+  <li><b>Information link:</b> The CST site opens in the system browser only on request. No draft or report is attached. Modemo does not track complaints.</li>
+  <li><b>Provider pages:</b> the "internet or fiber request" links open the providers' official pages in the system's in-app browser. The app does not attach your order details to these links.</li>
+  <li><b>Sharing:</b> when you tap "Share", the message you reviewed goes to your device's share sheet, and you choose where it goes.</li>
+</ul>
+<h2>Permissions</h2>
+<ul>
+  <li><b>Local network:</b> to communicate with your modem.</li>
+  <li><b>Photos (add only):</b> to save a Wi-Fi QR code when you ask.</li>
+</ul>
+<h2>Links and support</h2><p>GitHub Pages hosts this site. External sites receive connection details such as your IP address when opened. We use messages you send via X to respond. Do not send passwords, Wi-Fi codes or personal information.</p>
+<h2>Sharing</h2>
+<p>We do not sell your data. Reports and result cards leave your phone only if you share them.</p>
+<h2>Deleting your data</h2>
+<p>Use “حذف كل بياناتي” (Delete all my data) on the About screen to erase everything the app stores on your device, then delete the app if you wish. Don’t rely on deleting the app alone: on iOS, data kept in the Keychain can survive removal and return if you reinstall. This does not delete exported files, photos or copies shared outside the app. “فصل المودم” (Disconnect modem) removes only the saved modem login.</p>
+<h2>Disclaimer</h2>
+<p>Modemo is independent and not affiliated with the Communications, Space &amp; Technology Commission (CST), any government entity, or any internet provider. For information visit cst.gov.sa. All trademarks belong to their owners. Measurements are personal readings from your device, not certified measurements. Use the app only with equipment you own or are authorised to manage.</p>
+<h2>Contact</h2>
+<p><a href="https://x.com/AbdullahDevs95" dir="ltr">@AbdullahDevs95 · X</a></p>
+</section>
+</main>
+</body>
+</html>

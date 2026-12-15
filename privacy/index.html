@@ -34,10 +34,10 @@ body{overflow-wrap:anywhere}nav{display:flex;align-items:center;gap:16px;flex-wr
   <li>بيانات الدخول للمودم (العنوان، اسم المستخدم، كلمة المرور) — مشفّرة في Keychain على iOS وEncrypted Shared Preferences على Android.</li>
   <li>قد تظهر آخر نتيجة ونسبتها من الباقة في أدوات الشاشة واختصارات النظام. تُحفظ إعدادات المظهر والفحص التلقائي محليًا.</li>
   <li>نتائج قياس السرعة وسجل الانقطاعات وظروف كل قياس (واي فاي/بيانات، الوقت).</li>
-  <li>بيانات باقتك (المزود والسرعة المعلنة) التي تدخلها بنفسك.</li>
+  <li>بيانات باقتك (السرعة المعلنة واسم المزوّد الاختياري) التي تدخلها بنفسك.</li>
   <li>أسماء الأجهزة المتصلة بالمودم وعناوينها (MAC) عند عرضها أو حظرها.</li>
   <li>مسودة التواصل مع المزوّد لا تُحفظ بعد إغلاق المعاينة. لا يُطلب رقم شكوى. يمكنك إزالة أي بيانات قديمة عبر «حذف كل بياناتي».</li>
-  <li>رقم طلب الإنترنت أو الألياف الذي تدخله بنفسك، والمزود، وتاريخ الطلب وموعد التركيب الموعود.</li>
+  <li>رقم طلب الإنترنت أو الألياف الذي تدخله بنفسك، واسم المزوّد إن أدخلته، وتاريخ الطلب وموعد التركيب الموعود.</li>
 </ul>
 
 <h2>اتصالات يجريها التطبيق</h2>
@@ -48,7 +48,6 @@ body{overflow-wrap:anywhere}nav{display:flex;align-items:center;gap:16px;flex-wr
   <li><b>فحص بنق الألعاب:</b> اتصال قصير بخوادم سحابية عامة (Amazon Web Services) لقياس زمن الاستجابة فقط.</li>
   <li><b>صفحة المودم:</b> تبدأ داخل التطبيق من عنوان المودم المحلي الذي تربطه، وما بعدها يحدده المودم نفسه.</li>
   <li><b>رابط المعلومات:</b> يفتح موقع الهيئة (cst.gov.sa) في متصفح النظام عند اختيارك، دون إرفاق نص الرسالة أو التقرير. لا يتابع التطبيق الشكاوى.</li>
-  <li><b>صفحات المزودين:</b> روابط "طلب إنترنت أو ألياف" تفتح صفحات المزودين الرسمية في متصفح النظام داخل التطبيق. لا يرفق التطبيق بيانات طلبك بالرابط.</li>
   <li><b>المشاركة:</b> عند ضغطك "شارك" يُمرَّر نص الرسالة الذي راجعته إلى قائمة المشاركة في جهازك، وأنت تختار أين ترسله.</li>
 </ul>
 
@@ -87,10 +86,10 @@ body{overflow-wrap:anywhere}nav{display:flex;align-items:center;gap:16px;flex-wr
   <li>Modem login details (address, username, password), encrypted in the iOS Keychain / Android Encrypted Shared Preferences.</li>
   <li>The last reading and plan comparison may appear in widgets and system shortcuts. Appearance and automatic test settings are stored locally.</li>
   <li>Speed-test results, outage log and test conditions (Wi-Fi/mobile, time).</li>
-  <li>Your plan details (provider, advertised speed) that you enter.</li>
+  <li>Your plan details (advertised speed and optional provider name) that you enter.</li>
   <li>Names and MAC addresses of devices connected to your modem when shown or blocked.</li>
   <li>Provider message drafts are not saved after preview. No complaint number is requested. Use Delete all my data to remove legacy records.</li>
-  <li>The internet / fiber request number you enter, the provider, the request date and the promised installation date.</li>
+  <li>The internet / fiber request number you enter, the optional provider name, the request date and the promised installation date.</li>
 </ul>
 <h2>Network connections</h2>
 <ul><li>While the outage screen is open, Modemo checks connectivity via Cloudflare at 1.1.1.1. Opening the support link takes you to X, where its privacy policy applies.</li>
@@ -99,7 +98,6 @@ body{overflow-wrap:anywhere}nav{display:flex;align-items:center;gap:16px;flex-wr
   <li><b>Game ping test:</b> short connections to public cloud servers (Amazon Web Services), used only to measure response time. Like any connection, those servers see your IP address; nothing else is sent.</li>
   <li><b>Modem page:</b> opens inside the app starting at the local modem address you link; where it goes from there is up to the modem's own page.</li>
   <li><b>Information link:</b> The CST site opens in the system browser only on request. No draft or report is attached. Modemo does not track complaints.</li>
-  <li><b>Provider pages:</b> the "internet or fiber request" links open the providers' official pages in the system's in-app browser. The app does not attach your order details to these links.</li>
   <li><b>Sharing:</b> when you tap "Share", the message you reviewed goes to your device's share sheet, and you choose where it goes.</li>
 </ul>
 <h2>Permissions</h2>

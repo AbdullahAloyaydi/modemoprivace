@@ -46,7 +46,7 @@ body{overflow-wrap:anywhere}nav{display:flex;align-items:center;gap:16px;flex-wr
   <li><b>المودم في شبكتك المحلية:</b> يتصل التطبيق بالمودم مباشرة لعرض الأجهزة وتنفيذ ما تطلبه. لا تمر هذه البيانات بأي خادم خارجي.</li>
   <li><b>قياس السرعة:</b> يحمّل ويرفع بيانات اختبارية من خوادم Cloudflare (speed.cloudflare.com). مثل أي اتصال بالإنترنت، يرى الخادم عنوان IP الخاص بك. لا نرسل معه أي معلومات عنك. يعمل عند طلبك، وعند فتح التطبيق إذا فعّلت الفحص التلقائي (مغلق افتراضياً).</li>
   <li><b>فحص بنق الألعاب:</b> اتصال قصير بخوادم سحابية عامة (Amazon Web Services) لقياس زمن الاستجابة فقط.</li>
-  <li><b>صفحة المودم:</b> تفتح من عنوان المودم المحلي في متصفح الجهاز أو داخل التطبيق. لا نرفق بيانات الدخول بالرابط.</li>
+  <li><b>صفحة المودم:</b> عند فتح «شبكتي» نقرأ عنوان الموجّه من نظام الجهاز ونحاول معرفة نوعه محليًا من عنوان صفحة الإدارة دون إرسال بيانات دخول أثناء الاكتشاف. إذا تعذّر الربط المباشر، قد تُفتح الصفحة في متصفح الجهاز أو داخل التطبيق. لا نرفق بيانات الدخول بالرابط.</li>
   <li><b>رابط المعلومات:</b> يفتح موقع الهيئة (cst.gov.sa) في متصفح النظام عند اختيارك، دون إرفاق نص الرسالة أو التقرير. لا يتابع التطبيق الشكاوى.</li>
   <li><b>المشاركة:</b> عند ضغطك "شارك" يُمرَّر نص الرسالة الذي راجعته إلى قائمة المشاركة في جهازك، وأنت تختار أين ترسله.</li>
 </ul>
@@ -96,7 +96,7 @@ body{overflow-wrap:anywhere}nav{display:flex;align-items:center;gap:16px;flex-wr
   <li><b>Your modem (local network):</b> the app talks to your modem directly; this data does not pass through any external server.</li>
   <li><b>Speed test:</b> downloads and uploads test data from Cloudflare (speed.cloudflare.com). Like any internet connection, that server sees your IP address. We send nothing about you with it. It runs when you ask, and when you open the app if you turn on automatic checks (off by default).</li>
   <li><b>Game ping test:</b> short connections to public cloud servers (Amazon Web Services), used only to measure response time. Like any connection, those servers see your IP address; nothing else is sent.</li>
-  <li><b>Modem page:</b> opens the local modem address in the device browser or within the app. No login credentials are included in the link.</li>
+  <li><b>Modem page:</b> When you open My Network, the app reads the Wi-Fi gateway address from the system and tries to identify the router locally from its page title. Discovery sends no credentials. The local page may open in the device browser or within the app. No login credentials are included in the link.</li>
   <li><b>Information link:</b> The CST site opens in the system browser only on request. No draft or report is attached. Modemo does not track complaints.</li>
   <li><b>Sharing:</b> when you tap "Share", the message you reviewed goes to your device's share sheet, and you choose where it goes.</li>
 </ul>

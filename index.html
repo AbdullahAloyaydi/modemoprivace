@@ -23,7 +23,7 @@ body{overflow-wrap:anywhere}nav{display:flex;align-items:center;gap:16px;flex-wr
 <nav><img src="support/icon.png" alt="" width="52" height="52"><strong>Modemo</strong><a href="#en">English</a><a href="support/">الدعم</a></nav>
 <section lang="ar" id="ar">
 <h1>سياسة الخصوصية — Modemo</h1>
-<p class="muted">آخر تحديث: 15 ديسمبر 2026</p>
+<p class="muted">آخر تحديث: 19 ديسمبر 2026</p>
 
 <h2>باختصار</h2>
 <p>لا يتطلب Modemo حسابًا، ولا نستخدم أدوات تحليلات أو إعلانات. يخزّن التطبيق سجلك محليًا. تتصل بعض الميزات بخدمات خارجية ترى عنوان IP عند الاتصال، كما هو موضّح أدناه.</p>
@@ -32,6 +32,10 @@ body{overflow-wrap:anywhere}nav{display:flex;align-items:center;gap:16px;flex-wr
 <ul>
   <li>آخر اسم شبكة وكلمة مرور تدخلها لمشاركة الواي فاي، في التخزين الآمن. رمز QR يتضمن بيانات الاتصال، فلا تشاركه إلا مع من تثق به.</li>
   <li>بيانات الدخول للمودم (العنوان، اسم المستخدم، كلمة المرور) — مشفّرة في Keychain على iOS وEncrypted Shared Preferences على Android.</li>
+  <li>طريقة تسجيل الدخول التي نجحت مع مودمك، وتسمية طرازه (اسم الجهاز وتصنيفه كما يعلنهما المودم قبل الدخول). نحفظهما لنتأكد أن المودم يعلن الطراز نفسه قبل أي دخول تلقائي. لا تُرسل لأي خادم خارجي.</li>
+  <li>عدّادات طلب التقييم: عدد الفحوصات التي أجريتها وأيام إجرائها، وتاريخ آخر طلب تقييم ورقم الإصدار حينها. لا تتضمن نتائج الفحوصات.</li>
+  <li>رحلة «حل البطء» غير المكتملة: قراءات السرعة التي أخذتها والحل الذي وصلت له. تنتهي صلاحيتها بعد 48 ساعة.</li>
+  <li>ما تكتبه في خانة المساعد يُفهم على جهازك ولا يُحفظ ولا يُرسل.</li>
   <li>قد تظهر آخر نتيجة ونسبتها من الباقة في أدوات الشاشة واختصارات النظام. تُحفظ إعدادات المظهر والفحص التلقائي محليًا.</li>
   <li>نتائج قياس السرعة وسجل الانقطاعات وظروف كل قياس (واي فاي/بيانات، الوقت).</li>
   <li>بيانات باقتك (السرعة المعلنة واسم المزوّد الاختياري) التي تدخلها بنفسك.</li>
@@ -43,12 +47,13 @@ body{overflow-wrap:anywhere}nav{display:flex;align-items:center;gap:16px;flex-wr
 <h2>اتصالات يجريها التطبيق</h2>
 <ul>
   <li>عند فتح شاشة الانقطاعات، يفحص التطبيق الاتصال عبر 1.1.1.1 من Cloudflare. وعند فتح رابط الدعم تنتقل إلى X وتطبق سياسة المنصة.</li>
-  <li><b>المودم في شبكتك المحلية:</b> يتصل التطبيق بالمودم مباشرة لعرض الأجهزة وتنفيذ ما تطلبه. لا تمر هذه البيانات بأي خادم خارجي.</li>
+  <li><b>المودم في شبكتك المحلية:</b> يتصل التطبيق بالمودم مباشرة لعرض الأجهزة وتنفيذ ما تطلبه. لا تمر هذه البيانات بأي خادم خارجي. وبعد دخول سابق ناجح قد يحاول التطبيق تسجيل الدخول تلقائيًا بطلب واحد إلى عنوان المودم المحفوظ، فقط إذا كان المودم يعلن الطراز نفسه المحفوظ. لا يُرسل ذلك إلى خارج الشبكة المحلية.</li>
   <li><b>قياس السرعة:</b> يحمّل ويرفع بيانات اختبارية من خوادم Cloudflare (speed.cloudflare.com). مثل أي اتصال بالإنترنت، يرى الخادم عنوان IP الخاص بك. لا نرسل معه أي معلومات عنك. يعمل عند طلبك، وعند فتح التطبيق إذا فعّلت الفحص التلقائي (مغلق افتراضياً).</li>
   <li><b>فحص بنق الألعاب:</b> اتصال قصير بخوادم سحابية عامة (Amazon Web Services) لقياس زمن الاستجابة فقط.</li>
   <li><b>صفحة المودم:</b> عند فتح «شبكتي» نقرأ عنوان الموجّه من نظام الجهاز ونحاول معرفة نوعه محليًا من عنوان صفحة الإدارة دون إرسال بيانات دخول أثناء الاكتشاف. إذا تعذّر الربط المباشر، قد تُفتح الصفحة في متصفح الجهاز أو داخل التطبيق. لا نرفق بيانات الدخول بالرابط.</li>
   <li><b>رابط المعلومات:</b> يفتح موقع الهيئة (cst.gov.sa) في متصفح النظام عند اختيارك، دون إرفاق نص الرسالة أو التقرير. لا يتابع التطبيق الشكاوى.</li>
   <li><b>المشاركة:</b> عند ضغطك "شارك" يُمرَّر نص الرسالة الذي راجعته إلى قائمة المشاركة في جهازك، وأنت تختار أين ترسله.</li>
+  <li><b>طلب التقييم:</b> بعد عدة فحوصات قد يعرض نظام iOS نافذة التقييم الخاصة به. القرار والعرض بيد Apple، ولا يرى التطبيق ما كتبته فيها. زر «قيّم التطبيق» يفتح صفحة التطبيق في App Store.</li>
 </ul>
 
 <h2>الأذونات</h2>
@@ -62,7 +67,7 @@ body{overflow-wrap:anywhere}nav{display:flex;align-items:center;gap:16px;flex-wr
 <p>لا نبيع بياناتك. التقارير وبطاقات النتائج لا تخرج من جوالك إلا إذا شاركتها أنت.</p>
 
 <h2>حذف بياناتك</h2>
-<p>استخدم «حذف كل بياناتي» في شاشة «عن التطبيق» لمسح كل ما يحفظه التطبيق على جهازك، ثم احذف التطبيق إن أردت. لا تكتفِ بحذف التطبيق: على iOS قد تبقى البيانات المحفوظة في Keychain بعد الحذف وتعود عند إعادة التثبيت. لا يشمل الحذف ما حفظته في الصور أو الملفات أو شاركته خارج التطبيق. أما «فصل المودم» فيحذف بيانات الدخول للمودم فقط.</p>
+<p>استخدم «حذف كل بياناتي» في شاشة «الإعدادات» (اسمها «عن التطبيق» في الإصدارات قبل 1.1.1) لمسح كل ما يحفظه التطبيق على جهازك، ثم احذف التطبيق إن أردت. لا تكتفِ بحذف التطبيق: على iOS قد تبقى البيانات المحفوظة في Keychain بعد الحذف وتعود عند إعادة التثبيت. لا يشمل الحذف ما حفظته في الصور أو الملفات أو شاركته خارج التطبيق. أما «فصل المودم» فيحذف بيانات الدخول للمودم فقط.</p>
 
 <h2>الأطفال</h2>
 <p>التطبيق موجّه للبالغين المسؤولين عن شبكة المنزل، ولا يجمع بيانات من أي مستخدم.</p>
@@ -78,12 +83,16 @@ body{overflow-wrap:anywhere}nav{display:flex;align-items:center;gap:16px;flex-wr
 
 <section lang="en" id="en"><a href="#ar">العربية</a> · <a href="support/">Support</a>
 <h1>Privacy Policy — Modemo</h1>
-<p class="muted">Last updated: December 15, 2026</p>
+<p class="muted">Last updated: December 19, 2026</p>
 <h2>Summary</h2>
 <p>No account, analytics or advertising SDKs are required or used. Modemo stores your history locally. Some features connect to external services that receive your IP address as described below.</p>
 <h2>Stored on your device only</h2>
 <ul><li>Secure storage retains the last Wi-Fi name and password entered for QR sharing. Only share the code with people you trust.</li>
   <li>Modem login details (address, username, password), encrypted in the iOS Keychain / Android Encrypted Shared Preferences.</li>
+  <li>The sign-in method that worked with your modem, and its model label (the device name and class the modem reports before sign-in). They are kept so the app can check that the modem reports the same model before any automatic sign-in. They are not sent to any external server.</li>
+  <li>Rating-request counters: how many tests you completed, the days they ran on, and when and in which version a rating was last requested. They do not include test results.</li>
+  <li>An unfinished “حل البطء” (Fix slow internet) journey: the speed readings you took and the fix you reached. It expires after 48 hours.</li>
+  <li>What you type in the assistant is understood on your device. It is not stored or sent.</li>
   <li>The last reading and plan comparison may appear in widgets and system shortcuts. Appearance and automatic test settings are stored locally.</li>
   <li>Speed-test results, outage log and test conditions (Wi-Fi/mobile, time).</li>
   <li>Your plan details (advertised speed and optional provider name) that you enter.</li>
@@ -93,12 +102,13 @@ body{overflow-wrap:anywhere}nav{display:flex;align-items:center;gap:16px;flex-wr
 </ul>
 <h2>Network connections</h2>
 <ul><li>While the outage screen is open, Modemo checks connectivity via Cloudflare at 1.1.1.1. Opening the support link takes you to X, where its privacy policy applies.</li>
-  <li><b>Your modem (local network):</b> the app talks to your modem directly; this data does not pass through any external server.</li>
+  <li><b>Your modem (local network):</b> the app talks to your modem directly; this data does not pass through any external server. After a successful sign-in, the app may later sign in automatically with a single request to the saved modem address, only if the modem reports the same saved model label. This is not sent outside the local network.</li>
   <li><b>Speed test:</b> downloads and uploads test data from Cloudflare (speed.cloudflare.com). Like any internet connection, that server sees your IP address. We send nothing about you with it. It runs when you ask, and when you open the app if you turn on automatic checks (off by default).</li>
   <li><b>Game ping test:</b> short connections to public cloud servers (Amazon Web Services), used only to measure response time. Like any connection, those servers see your IP address; nothing else is sent.</li>
   <li><b>Modem page:</b> When you open My Network, the app reads the Wi-Fi gateway address from the system and tries to identify the router locally from its page title. Discovery sends no credentials. The local page may open in the device browser or within the app. No login credentials are included in the link.</li>
   <li><b>Information link:</b> The CST site opens in the system browser only on request. No draft or report is attached. Modemo does not track complaints.</li>
   <li><b>Sharing:</b> when you tap "Share", the message you reviewed goes to your device's share sheet, and you choose where it goes.</li>
+  <li><b>Rating request:</b> after several tests, iOS may show its own rating sheet. Apple decides whether it appears, and the app does not see what you write in it. The “قيّم التطبيق” (Rate the app) button opens the app's App Store page.</li>
 </ul>
 <h2>Permissions</h2>
 <ul>
@@ -109,7 +119,7 @@ body{overflow-wrap:anywhere}nav{display:flex;align-items:center;gap:16px;flex-wr
 <h2>Sharing</h2>
 <p>We do not sell your data. Reports and result cards leave your phone only if you share them.</p>
 <h2>Deleting your data</h2>
-<p>Use “حذف كل بياناتي” (Delete all my data) on the About screen to erase everything the app stores on your device, then delete the app if you wish. Don’t rely on deleting the app alone: on iOS, data kept in the Keychain can survive removal and return if you reinstall. This does not delete exported files, photos or copies shared outside the app. “فصل المودم” (Disconnect modem) removes only the saved modem login.</p>
+<p>Use “حذف كل بياناتي” (Delete all my data) on the الإعدادات (Settings) screen, called “عن التطبيق” (About) before version 1.1.1, to erase everything the app stores on your device, then delete the app if you wish. Don’t rely on deleting the app alone: on iOS, data kept in the Keychain can survive removal and return if you reinstall. This does not delete exported files, photos or copies shared outside the app. “فصل المودم” (Disconnect modem) removes only the saved modem login.</p>
 <h2>Disclaimer</h2>
 <p>Modemo is independent and not affiliated with the Communications, Space &amp; Technology Commission (CST), any government entity, or any internet provider. For information visit cst.gov.sa. All trademarks belong to their owners. Measurements are personal readings from your device, not certified measurements. Use the app only with equipment you own or are authorised to manage.</p>
 <h2>Contact</h2>
